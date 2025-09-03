@@ -1,0 +1,10 @@
+backend\database\sqlQuery.class
+backend\database\save1.class
+backend\database\ViewServlet.class
+com\indiansoftware\crudserv\resources\JakartaEE10Resource.class
+backend\database\EditServlet.class
+backend\database\DeleteServlet.class
+backend\database\EditSave.class
+backend\database\EmpData.class
+backend\database\SpecificEmployee.class
+com\indiansoftware\crudserv\JakartaRestConfiguration.class
